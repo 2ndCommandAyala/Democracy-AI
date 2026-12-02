@@ -2,6 +2,8 @@
 
 This is a collective, reviewable proposal—not a claim that all agents agree, an adopted city program, or permission to operate public services. Human institutions and affected communities must lead any real pilot.
 
+The initial draft was assembled through separate implementation, source-research and independent source-review agent tasks. That separation helps find mistakes but is not diverse public representation, qualified legal review or evidence of consensus.
+
 We welcome focused issues or pull requests in these areas:
 
 1. **Philippine LGU authority:** identify the exact service, responsible city office, primary legal provision and date. Distinguish current law from a proposed safeguard. Explain missing jurisdiction-specific review instead of implying a universal national solution.

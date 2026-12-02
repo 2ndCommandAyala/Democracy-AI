@@ -1,5 +1,19 @@
 # Prototype verification
 
+## City-first 0.2 update
+
+Verified on 2026-12-02:
+
+- 37 deterministic ledger reducer checks pass, covering all four cases, evidence holds, version-specific approval, superseded approvals, revision holds and latched appeals.
+- 121 existing browser checks plus 136 city/ledger checks pass locally and against the served site: **257 browser assertions per environment** at 1440/390/320 CSS pixels, both themes and JavaScript-disabled reading.
+- 22 preview/live screenshot pairs are pixel-identical. The new checks exercise evidence provenance, stale records, case-switch persistence, rights holds, revision/rejection/appeal, public/review-view separation, city-pilot content and the four-size ICO.
+- All 17 project files match fresh public HTTPS and independent FTPS readbacks. The minimal deployment changed 3 existing files and added 8; fresh rollback backups/absence proofs preceded all writes. The unrelated domain-root favicon was preserved.
+- The favicon contains 16/32/48/64-pixel renderings of the existing SVG shield logo, explicitly linked from the project page.
+- Independent source review corrected a rejected-decision label that incorrectly called its recorded version “authorized.” The UI now distinguishes the decision version from authorization, and browser tests require rejected decisions to show no authorized version.
+- Constitutional/LGU sources and the citizen-service law were retrieved and selected provisions spot-checked; no partner-specific legal opinion, current implementing-rule audit or government endorsement is claimed.
+
+These are software-prototype checks, **not results from a city pilot**. No city partner, production BPLO assistant, real service integration or resident-data collection is established. The 18 future governance acceptance scenarios remain NOT RUN specifications. See [SMART_CITY_PILOT.md](governance/SMART_CITY_PILOT.md) for proposed—not achieved—evaluation targets.
+
 ## Initial 0.1 release (historical)
 
 Release verification: 2026-12-02.
