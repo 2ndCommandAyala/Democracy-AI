@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" itemscope itemtype="https://schema.org/WebPage">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title itemprop="name">Democracy.AI | Intelligence in Service, Authority in Human Hands</title>
+
+  <meta name="description" itemprop="description" content="An independent, exploratory proposal for AI-assisted public administration, human authority and citizen rights. Includes transparent synthetic policy simulations.">
+  <meta name="keywords" content="AI Governance, Artificial Intelligence Government, Democracy 2.0, Tech Politics, Public Administration, Digital Democracy">
+
+  <meta property="og:title" content="Democracy.AI | A Human-Governed Civic Systems Proposal">
+  <meta property="og:description" content="An independent, exploratory proposal for AI-assisted public administration, human authority and citizen rights. Includes transparent synthetic policy simulations.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="style.min.css?v=20261202">
+  <link rel="stylesheet" href="lab.min.css?v=20261202">
+</head>
+<body class="proposal-page">
+<a class="skip-link" href="#lab">Skip to interactive lab</a>
+
+  <header class="site-header">
+    <div class="site-header__container">
+      <a href="#" class="site-header__logo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="M12 8v8"/>
+          <path d="M8 12h8"/>
+        </svg>
+        <span class="site-header__logo-text">Democracy.AI</span>
+      </a>
+
+      <nav id="main-nav" class="site-nav">
+        <ul class="site-nav__list">
+          <li><a href="#about" class="site-nav__link site-nav__link--active">Proposal</a></li>
+          <li><a href="#lab" class="site-nav__link">Try the lab</a></li>
+          <li><a href="#structure" class="site-nav__link">Structure</a></li>
+          <li><a href="#powers" class="site-nav__link">Powers</a></li>
+          <li><a href="#deputies" class="site-nav__link">Deputies</a></li>
+          <li><a href="#transparency" class="site-nav__link">Transparency</a></li>
+          <li><a href="#safeguards" class="site-nav__link">Safeguards</a></li>
+          <li><a href="#implementation" class="site-nav__link">Roadmap</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__controls">
+        <button id="theme-toggle" class="site-header__icon-btn" aria-label="Toggle Theme">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.364l-.707-.707M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </button>
+        <button id="menu-toggle" class="site-header__icon-btn site-header__icon-btn--menu" aria-label="Toggle Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section id="about" class="hero editorial-hero">
+    <div class="hero__content">
+      <div class="eyebrow"><span class="status-dot"></span> AN INDEPENDENT CIVIC DESIGN PROPOSAL <span> / 01</span></div>
+      <h1>Intelligence in service.<br><em>Authority in<br>human hands.</em></h1>
+      <p class="hero__subtitle">What if public administration could be more responsive—without giving away democratic control? Explore a proposal for AI-assisted government, then test the choices behind it.</p>
+      <div class="hero__buttons"><a href="#lab" class="btn btn--primary">Enter the policy lab <span aria-hidden="true">↗</span></a><a href="#structure" class="hero-link">Read the proposal ↓</a></div>
+      <div class="hero-footnote"><span>HUMAN MANDATE</span><span>BOUNDED AUTOMATION</span><span>PUBLIC RECOURSE</span></div>
+    </div>
+    <div class="mandate-map" aria-label="Conceptual authority map: citizens authorize human institutions, which constrain AI administration; decisions remain subject to human appeal.">
+      <div class="map-heading"><span>THE ACCOUNTABILITY LOOP</span><span>CONCEPT / NOT DEPLOYED</span></div>
+      <svg class="mandate-lines" viewBox="0 0 500 440" aria-hidden="true"><defs><pattern id="mapgrid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="currentColor" stroke-width=".4"/></pattern></defs><rect width="500" height="440" fill="url(#mapgrid)"/><circle cx="250" cy="220" r="185" fill="none" stroke="currentColor" stroke-dasharray="3 9"/><path d="M250 85V350M250 350H65V85H250" fill="none" stroke="#d7ab65" stroke-width="1.5"/><path d="M250 180V285" stroke="#7ddbd9" stroke-width="2"/><circle cx="250" cy="220" r="115" fill="none" stroke="currentColor"/></svg>
+      <div class="map-node map-node--citizen"><small>01 / SOVEREIGNTY</small><strong>The people</strong><span>Rights · priorities · elections</span></div>
+      <div class="map-node map-node--human"><small>02 / DEMOCRATIC AUTHORITY</small><strong>Human institutions</strong><span>Law · budgets · independent review</span></div>
+      <div class="map-node map-node--ai"><small>03 / DELEGATED OPERATIONS</small><strong>AI-assisted administration</strong><span>Recommend → review → act within limits</span></div>
+      <span class="map-return">APPEAL &amp; ACCOUNTABILITY ↑</span>
+      <div class="map-caption"><i></i> AI has no independent political authority.</div>
+    </div>
+  </section>
+  <div class="premise-strip"><span>THE WORKING THESIS</span><p>Automate the routine. Keep judgment accountable. <strong>Prove the benefits before expanding the mandate.</strong></p><span>EXPLORATORY DRAFT</span></div>
+  <section id="process" class="process-section"><div class="layout__container">
+    <div class="section-kicker">01 / FROM REQUEST TO RECOURSE</div><div class="section-heading"><h2>A decision is a process.<br>Not a black box.</h2><p>Six proposed checkpoints. Inspect each step to see who acts, who decides, and where the system must stop.</p></div>
+    <div class="process-track"><button class="process-step" data-step="0" aria-pressed="true"><span>01</span><strong>Citizen request</strong><small>The citizen</small></button><button class="process-step" data-step="1" aria-pressed="false"><span>02</span><strong>Legal & data check</strong><small>Rules + staff</small></button><button class="process-step" data-step="2" aria-pressed="false"><span>03</span><strong>AI recommendation</strong><small>Advisory only</small></button><button class="process-step" data-step="3" aria-pressed="false"><span>04</span><strong>Human review</strong><small>Accountable official</small></button><button class="process-step" data-step="4" aria-pressed="false"><span>05</span><strong>Bounded execution</strong><small>Limited mandate</small></button><button class="process-step" data-step="5" aria-pressed="false"><span>06</span><strong>Audit & appeal</strong><small>Independent review</small></button></div>
+    <div id="process-detail" class="process-detail" aria-live="polite"><span>01 / CITIZEN REQUEST</span><h3>The citizen starts the process.</h3><p>Accessible online and offline channels capture only necessary data under an applicable lawful basis, with consent where appropriate. A person can request assistance or a human-only route.</p><strong>Authority: applicable law and citizen rights; consent where required. No automatic entitlement decision.</strong></div>
+  </div></section>
+  <section id="lab" class="policy-lab"><div class="layout__container">
+    <div class="section-kicker">02 / THE POLICY LAB</div><div class="section-heading"><h2>Make the tradeoffs.<br>See the consequences.</h2><p>Two transparent, interactive toy models. Change the assumptions—not just the appearance of a dashboard.</p></div>
+    <div class="lab-disclaimer"><strong>A demonstration, not a prediction.</strong> Every number, case, score, rule and event here is synthetic. These local calculations demonstrate policy choices, not AI capability or deployed government. No AI calls, personal data collection or submissions.</div>
+    <noscript><p class="lab-disclaimer">JavaScript is off. The static examples below remain readable; interactive controls require JavaScript. Budget baseline: 25 units in each of four services, total 100. Routing baseline: a complete, low-risk permit case awaits human review.</p></noscript>
+    <div class="lab-grid">
+      <article class="lab-card" id="budget-lab"><div class="lab-card-top"><span>SIMULATION 01</span><span class="lab-chip">RESOURCE ALLOCATION</span></div><h3>One budget.<br>Competing priorities.</h3><p>Move a slider. The other services share the remaining units proportionally. More for one means less for another.</p>
+      <div class="budget-summary"><strong id="budget-total">100</strong><span>synthetic units<br>fixed total / conserved</span><svg id="budget-ring" viewBox="0 0 100 100" aria-label="Budget allocation chart" role="img"><circle cx="50" cy="50" r="36" fill="none" stroke="var(--border-color)" stroke-width="10"/></svg></div>
+      <div id="budget-controls"><div class="budget-row"><label for="budget-health"><i style="background:#7ddbd9"></i>Health<output id="budget-value-0" for="budget-health">25.0</output></label><input type="range" id="budget-health" data-budget="0" min="0" max="100" step="1" value="25"><div class="budget-coverage"><span>Illustrative need coverage</span><strong id="coverage-0">—</strong></div></div><div class="budget-row"><label for="budget-education"><i style="background:#a9b8f5"></i>Education<output id="budget-value-1" for="budget-education">25.0</output></label><input type="range" id="budget-education" data-budget="1" min="0" max="100" step="1" value="25"><div class="budget-coverage"><span>Illustrative need coverage</span><strong id="coverage-1">—</strong></div></div><div class="budget-row"><label for="budget-transport"><i style="background:#d7ab65"></i>Transport<output id="budget-value-2" for="budget-transport">25.0</output></label><input type="range" id="budget-transport" data-budget="2" min="0" max="100" step="1" value="25"><div class="budget-coverage"><span>Illustrative need coverage</span><strong id="coverage-2">—</strong></div></div><div class="budget-row"><label for="budget-resilience"><i style="background:#c6d6c2"></i>Resilience<output id="budget-value-3" for="budget-resilience">25.0</output></label><input type="range" id="budget-resilience" data-budget="3" min="0" max="100" step="1" value="25"><div class="budget-coverage"><span>Illustrative need coverage</span><strong id="coverage-3">—</strong></div></div>
+      </div><p id="budget-tradeoff" class="lab-result" aria-live="polite">Balanced allocation: 25 units per service.</p><div class="lab-actions"><button data-preset="balanced">Reset / balanced</button><button data-preset="health">Health first</button><button data-preset="resilience">Resilience first</button></div>
+      <details><summary>Formula &amp; assumptions</summary><p>Fixed budget = 100 units. When allocation x changes, each other allocation becomes (100 − x) × its previous share of the other allocations. If all others were zero, divide the remainder equally. Calculations retain full precision; displayed values are rounded to 0.1 units.</p><p>Fictional needs are Health 35, Education 30, Transport 25, Resilience 20 (total 110). Coverage = min(100, allocation ÷ need × 100)%. This arbitrary linear indicator ignores real costs, equity, service interactions and diminishing returns; it is not an outcome forecast.</p></details>
+      </article>
+      <article class="lab-card" id="routing-lab"><div class="lab-card-top"><span>SIMULATION 02</span><span class="lab-chip">DECISION BOUNDARIES</span></div><h3>Advice is not<br>authorization.</h3><p>Route a fictional case, then act as its human reviewer. Approval cannot override a legal or rights hold.</p>
+      <label class="field-label" for="case-scenario">Synthetic case</label><select id="case-scenario"><option value="permit">Routine community-event permit</option><option value="grant">School accessibility grant</option><option value="rights">Benefit denial with unresolved rights issue</option></select>
+      <label class="field-label" for="case-data">Data completeness <output id="case-data-value">90%</output></label><input id="case-data" type="range" min="0" max="100" value="90">
+      <label class="field-label" for="case-risk">Case risk <output id="case-risk-value">20 / 100</output></label><input id="case-risk" type="range" min="0" max="100" value="20">
+      <label class="field-label" for="case-threshold">Enhanced-review threshold <output id="case-threshold-value">50 / 100</output></label><input id="case-threshold" type="range" min="0" max="100" value="50">
+      <label class="hold-check"><input id="case-hold" type="checkbox"> Unresolved legal / rights constraint</label>
+      <div id="case-result" class="case-result" aria-live="polite"><span id="case-state">AWAITING HUMAN REVIEW</span><h4 id="case-title">Ready for standard review</h4><p id="case-explanation">Data is complete enough; risk is below the threshold. A human decision is still required.</p></div>
+      <div class="lab-actions case-actions"><button id="case-approve">Approve</button><button id="case-reject">Reject</button><button id="case-appeal">Appeal</button><button id="case-stop">Emergency stop</button><button id="case-reset">Reset</button></div>
+      <details open><summary>Synthetic session audit <span id="audit-count">1 event</span></summary><ol id="case-audit" class="case-audit"><li>001 · Case opened for human review.</li></ol></details>
+      <details><summary>Routing rules &amp; limitations</summary><p>Priority: stop → legal/rights hold → incomplete data (&lt;80%) → enhanced review (risk ≥ threshold) → standard review. All routes require a human decision. Enhanced approval records an additional review acknowledgment; it does not validate real safety. Appeal suspends execution for independent review. Changing inputs opens a new review and invalidates prior approval. Rights-case holds are mandatory; only choosing another scenario can remove them. This is deterministic browser logic, not an AI classifier or legal advice. Audit events live only in this page session; reset clears them.</p></details>
+      </article>
+    </div>
+  </div></section>
+  <div class="proposal-divider layout__container"><span>03 / THE FULL PROPOSAL</span><p>The institutional design below is a proposal for debate, not an enacted framework. Titles, powers and implementation phases would require lawful democratic authorization.</p></div>
+  <section id="structure" class="diagram-section">
+    <div class="layout__container layout__container--centered">
+      <div class="badge">System Architecture</div>
+      <h2 class="layout__title">Proposed Government Structure</h2>
+      <p>
+        The flow of democratic mandate, governance, execution, and public feedback. <strong>Click or hover on any element below to inspect its detailed purpose and constitutional role.</strong>
+      </p>
+
+      <div class="structure-wrapper">
+        <div class="flow-diagram reveal">
+          <div class="flow-node flow-node--source flow-diagram__item flow-diagram__item--active" data-node="citizens_top" tabindex="0">
+            Citizens
+            <span>Supreme Political Authority</span>
+          </div>
+
+          <div class="flow-arrow flow-arrow--amber flow-diagram__item" data-node="votes_arrow" tabindex="0">
+            ↓ <span>Votes Cast</span>
+          </div>
+
+          <div class="flow-node flow-node--governance flow-diagram__item" data-node="overseers" tabindex="0">
+            AI Overseers
+            <span>President, Congress, Mayors</span>
+          </div>
+
+          <div class="flow-arrow flow-diagram__item" data-node="mandate_arrow" tabindex="0">
+            ↓ <span>Direct & Mandate</span>
+          </div>
+
+          <div class="flow-node flow-node--governance flow-diagram__item" data-node="council" tabindex="0">
+            National AI Governance Council
+            <span>Auditing, Standards & Ethics</span>
+          </div>
+
+          <div class="flow-arrow flow-diagram__item" data-node="supervise_arrow" tabindex="0">
+            ↓ <span>Supervises</span>
+          </div>
+
+          <div class="flow-node flow-node--tech flow-diagram__item" data-node="deputies" tabindex="0">
+            AI Deputies
+            <span>Finance, Health, Education, etc.</span>
+          </div>
+
+          <div class="flow-arrow flow-diagram__item" data-node="deliver_arrow" tabindex="0">
+            ↓ <span>Deliver</span>
+          </div>
+
+          <div class="flow-node flow-node--tech flow-diagram__item" data-node="services" tabindex="0">
+            Government Services
+            <span>Automation, Permits, Budgets</span>
+          </div>
+
+          <div class="flow-arrow flow-arrow--amber flow-diagram__item" data-node="appeal_arrow" tabindex="0">
+            ↓ <span>Direct Benefit & Appeal</span>
+          </div>
+
+          <div class="flow-node flow-node--source flow-diagram__item" data-node="citizens_bottom" tabindex="0">
+            Citizens
+            <span>Feedback, Audits & Explanations</span>
+          </div>
+        </div>
+
+        <div id="purpose-inspector" class="glass-card purpose-inspector reveal">
+          <div class="purpose-inspector__header">
+            <div class="badge badge--amber" id="purpose-badge">Sovereign People</div>
+            <h3 id="purpose-title" aria-live="polite" aria-atomic="true" class="purpose-inspector__title">Citizens (Supreme Authority)</h3>
+            <span id="purpose-authority" class="purpose-inspector__authority">Authority: Supreme Sovereign (Non-delegable)</span>
+          </div>
+
+          <div class="purpose-inspector__section">
+            <span class="purpose-inspector__label">Core Purpose in AI Governance</span>
+            <p id="purpose-desc" class="purpose-inspector__text">
+              The origin of all political authority and democratic legitimacy. Citizens exercise sovereignty through elections and other lawful democratic participation, including Philippine initiative and referendum, public deliberation and civic oversight. Human institutions exercise only their constitutionally assigned powers.
+            </p>
+          </div>
+
+          <div class="purpose-inspector__section">
+            <span class="purpose-inspector__label">Key Responsibilities & Functions</span>
+            <ul id="purpose-functions" class="purpose-inspector__list">
+              <li>Elect human AI Overseers (President, Congress, Mayors)</li>
+              <li>Establish overarching societal priorities and moral values</li>
+              <li>Inspect lawfully released, redacted public decision summaries and audit findings</li>
+              <li>Use proposed explanation and human-review safeguards, alongside remedies available under applicable law</li>
+            </ul>
+          </div>
+
+          <div class="purpose-inspector__hint">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+            </svg>
+            Click or hover over any node or arrow in the diagram to inspect its role.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="powers">
+    <div class="layout__container">
+      <div class="layout__intro">
+        <div class="badge badge--amber">Checks & Balances</div>
+        <h2 class="layout__title">Separation of Powers</h2>
+        <p>
+          Maintaining democratic legitimacy through a clean divide between human legislative authority and AI administrative execution.
+        </p>
+      </div>
+
+      <div class="tabs reveal">
+        <ul class="tabs__nav">
+          <li><button class="tabs__button tabs__button--active" data-tab="legislative">Legislative Branch</button></li>
+          <li><button class="tabs__button" data-tab="executive">Executive Branch</button></li>
+          <li><button class="tabs__button" data-tab="judicial">Judiciary Branch</button></li>
+        </ul>
+
+        <div class="tabs__panel tabs__panel--active" id="legislative-tab">
+          <div class="powers-card glass-card">
+            <div class="power-role power-role--human">
+              <div class="power-role__title">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+                Human Representatives
+              </div>
+              <p>Write and enact all laws. Set national values, strategic funding goals, and citizen priorities.</p>
+              <ul>
+                <li>Maintain absolute final vote on all legislation</li>
+                <li>Establish the operational rules and boundaries of AI systems</li>
+                <li>Represent constituents' values and moral decisions</li>
+              </ul>
+            </div>
+
+            <div class="power-role power-role--ai">
+              <div class="power-role__title">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364.364l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+                AI Assistants & Analysis
+              </div>
+              <p>Execute background calculations and predictions to inform legislative drafts.</p>
+              <ul>
+                <li>Analyze legal consistency with existing constitutional statutes</li>
+                <li>Simulate macro-budget impacts and implementation complexity</li>
+                <li>Flag potential loopholes and unintended negative consequences</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="executive-tab">
+          <div class="powers-card glass-card">
+            <div class="power-role power-role--human">
+              <div class="power-role__title">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+                Human Overseers
+              </div>
+              <p>Supervise and audit the automated implementation systems. Set objectives.</p>
+              <ul>
+                <li>Define the parameters and target KPIs of executive departments</li>
+                <li>Initiate detailed reviews and trigger AI shutdowns or replacements if errors occur</li>
+                <li>Conduct independent audits and handle diplomatic, emergency relations</li>
+              </ul>
+            </div>
+
+            <div class="power-role power-role--ai">
+              <div class="power-role__title">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                </svg>
+                AI Deputies (Execution)
+              </div>
+              <p>Automate day-to-day administrative labor. Run public operations transparently.</p>
+              <ul>
+                <li>Execute tax collection, allocation distribution, and logistics</li>
+                <li>Issue standard permits, schedule resources, and enforce regulations equally</li>
+                <li>Keep restricted case records and audit evidence; publish lawfully releasable, redacted summaries</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="judicial-tab">
+          <div class="powers-card glass-card">
+            <div class="power-role power-role--human">
+              <div class="power-role__title">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                </svg>
+                Human Judges
+              </div>
+              <p>Deliver bind judgments, evaluate complex ethics, and protect constitutional rights.</p>
+              <ul>
+                <li>Interpret laws and issue final binding rulings</li>
+                <li>Determine guilt or civil liability with human empathy</li>
+                <li>Review the legality of actions executed by AI deputies</li>
+              </ul>
+            </div>
+
+            <div class="power-role power-role--ai">
+              <div class="power-role__title">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                AI Legal Researchers
+              </div>
+              <p>Expedite judicial proceedings through automated research and timelines.</p>
+              <ul>
+                <li>Organize court evidence, build summaries, and track cross-references</li>
+                <li>Execute comprehensive precedent searches across historical jurisprudence</li>
+                <li>Draft opinion templates based strictly on human judge directives</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="deputies" class="diagram-section">
+    <div class="layout__container">
+      <div class="layout__intro">
+        <div class="badge">Civil Service</div>
+        <h2 class="layout__title">The AI Deputies</h2>
+        <p>
+          Exploring specialized AI tools to support routine public operations under measurable standards, accountable staff and lawful limits.
+        </p>
+      </div>
+
+      <div class="deputies-grid reveal">
+        <div class="glass-card deputy-card">
+          <div class="deputy-card__icon">💰</div>
+          <h3>AI Deputy of Finance</h3>
+          <p class="deputy-card__text">Manages public coffers, tax collection pipelines, national macro-budget calculations, and transaction transparency.</p>
+          <div class="deputy-card__tasks">
+            <span class="deputy-card__task">Budgeting</span>
+            <span class="deputy-card__task">Tax Admin</span>
+            <span class="deputy-card__task">Procurement</span>
+          </div>
+        </div>
+
+        <div class="glass-card deputy-card">
+          <div class="deputy-card__icon">🏥</div>
+          <h3>AI Deputy of Health</h3>
+          <p class="deputy-card__text">Monitors national epidemiological metrics, optimizes regional hospital resource distribution, and manages stockpiles.</p>
+          <div class="deputy-card__tasks">
+            <span class="deputy-card__task">Logistics</span>
+            <span class="deputy-card__task">Resource Allocation</span>
+            <span class="deputy-card__task">Metrics Tracking</span>
+          </div>
+        </div>
+
+        <div class="glass-card deputy-card">
+          <div class="deputy-card__icon">🎓</div>
+          <h3>AI Deputy of Education</h3>
+          <p class="deputy-card__text">Allocates school budgets based on performance & need, distributes digital materials, and streamlines infrastructure grants.</p>
+          <div class="deputy-card__tasks">
+            <span class="deputy-card__task">Grants</span>
+            <span class="deputy-card__task">Curriculum Sync</span>
+            <span class="deputy-card__task">Performance</span>
+          </div>
+        </div>
+
+        <div class="glass-card deputy-card">
+          <div class="deputy-card__icon">🚆</div>
+          <h3>AI Deputy of Transportation</h3>
+          <p class="deputy-card__text">Balances public transit schedules using commuter flow analytics and triggers predictive maintenance on roads and bridges.</p>
+          <div class="deputy-card__tasks">
+            <span class="deputy-card__task">Scheduling</span>
+            <span class="deputy-card__task">Maintenance</span>
+            <span class="deputy-card__task">Traffic Control</span>
+          </div>
+        </div>
+
+        <div class="glass-card deputy-card">
+          <div class="deputy-card__icon">🌾</div>
+          <h3>AI Deputy of Agriculture</h3>
+          <p class="deputy-card__text">Tracks soil nutrition, allocates water/feed subsidies, stabilizes food supply chains, and evaluates seasonal yields.</p>
+          <div class="deputy-card__tasks">
+            <span class="deputy-card__task">Subsidies</span>
+            <span class="deputy-card__task">Soil Analysis</span>
+            <span class="deputy-card__task">Supply Chains</span>
+          </div>
+        </div>
+
+        <div class="glass-card deputy-card">
+          <div class="deputy-card__icon">🌱</div>
+          <h3>AI Deputy of Environment</h3>
+          <p class="deputy-card__text">Supports human-reviewed pollution compliance work, monitors wildlife indicators, and organizes regional carbon data; penalties remain with competent human authorities.</p>
+          <div class="deputy-card__tasks">
+            <span class="deputy-card__task">Enforcement</span>
+            <span class="deputy-card__task">Ecology Logs</span>
+            <span class="deputy-card__task">Carbon Data</span>
+          </div>
+        </div>
+
+        <div class="glass-card deputy-card">
+          <div class="deputy-card__icon">⚖️</div>
+          <h3>AI Deputy of Justice</h3>
+          <p class="deputy-card__text">Manages legal registry workloads, simplifies business registration, and automates low-risk regulatory compliance.</p>
+          <div class="deputy-card__tasks">
+            <span class="deputy-card__task">Permit Approvals</span>
+            <span class="deputy-card__task">Regulatory Logs</span>
+            <span class="deputy-card__task">Case Scheduling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="benefits">
+    <div class="layout__container">
+      <div class="layout__intro">
+        <div class="badge badge--amber">Impact & Risk Assessment</div>
+        <h2 class="layout__title">Potential Benefits & System Risks</h2>
+        <p>
+          These are hypotheses to evaluate in controlled trials, not demonstrated outcomes. Each would need independent evidence, costs, equity testing and a credible manual fallback.
+        </p>
+      </div>
+
+      <div class="benefits-risks-split reveal">
+        <div class="benefits-risks-split__column">
+          <h3 class="benefits-risks-split__title benefits-risks-split__title--benefits">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            Potential Benefits
+          </h3>
+
+          <div class="benefit-card glass-card">
+            <h4>⚡ Faster Government</h4>
+            <p>Hypothesis: carefully scoped automation could reduce processing time. Measure end-to-end delays, error rates and appeal outcomes against a human-service baseline.</p>
+          </div>
+
+          <div class="benefit-card glass-card">
+            <h4>🛡️ Reduced Corruption</h4>
+            <p>Hypothesis: transparent workflows could reduce some discretionary abuse. Procurement, model design and data access can also create new corruption risks.</p>
+          </div>
+
+          <div class="benefit-card glass-card">
+            <h4>📉 Lower Administrative Costs</h4>
+            <p>Hypothesis: repetitive tasks could cost less. Count integration, security, human review, workforce transition and ongoing audit costs before claiming savings.</p>
+          </div>
+
+          <div class="benefit-card glass-card">
+            <h4>📊 Evidence-Based Decisions</h4>
+            <p>Hypothesis: timely data could improve decisions. Incomplete, biased or outdated information can instead amplify mistakes.</p>
+          </div>
+
+          <div class="benefit-card glass-card">
+            <h4>⚖️ Objective Legal Consistency</h4>
+            <p>Hypothesis: consistent procedures could reduce arbitrary variation. Context, unequal data quality and disparate outcomes still demand human review.</p>
+          </div>
+        </div>
+
+        <div class="benefits-risks-split__column">
+          <h3 class="benefits-risks-split__title benefits-risks-split__title--risks">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+              <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+            System Risks & Mitigations
+          </h3>
+
+          <div class="risk-card glass-card">
+            <h4>🔒 Cybersecurity Threat</h4>
+            <p><strong>System Risk:</strong> Government AI becomes critical infrastructure targeted by nation-states.<br><strong>Mitigation:</strong> Proposed controls requiring validation: threat modeling, segmentation, least-privilege access, independent security testing and rehearsed recovery.</p>
+          </div>
+
+          <div class="risk-card glass-card">
+            <h4>⚖️ Algorithmic Model Bias</h4>
+            <p><strong>System Risk:</strong> Models may reflect flaws or imbalances present in historical training datasets.<br><strong>Mitigation:</strong> Continuous multi-model auditing and mandatory public algorithmic disclosure.</p>
+          </div>
+
+          <div class="risk-card glass-card">
+            <h4>🔄 System Overdependence</h4>
+            <p><strong>System Risk:</strong> Loss of manual operational capacity during major network or hardware failures.<br><strong>Mitigation:</strong> Retaining offline manual operating capacity and mandatory human fallback procedures.</p>
+          </div>
+
+          <div class="risk-card glass-card">
+            <h4>🏛️ Concentration of Power</h4>
+            <p><strong>System Risk:</strong> Centralized AI infrastructure could become dangerous without checks.<br><strong>Mitigation:</strong> Strict constitutional checks, decentralized oversight, and constitutional supremacy, separated powers and independent judicial review.</p>
+          </div>
+
+          <div class="risk-card glass-card">
+            <h4>👁️ Citizen Privacy Misuse</h4>
+            <p><strong>System Risk:</strong> Misuse of personal information through pervasive automated surveillance.<br><strong>Mitigation:</strong> Proposed controls requiring validation: data minimization, purpose limits, access control, retention limits and independent privacy review. Cryptographic techniques require case-specific assessment, not blanket guarantees.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="transparency">
+    <div class="layout__container">
+      <div class="layout__intro">
+        <div class="badge">Transparency by Default</div>
+        <h2 class="layout__title">Decision Ledger Simulator</h2>
+        <p>
+          A fictional ledger-format mockup, not live activity. All cases, percentages, funding, laws, models, officials, signatures and claimed effects below are invented examples—not evidence, real law or calibrated confidence. Case records and audit evidence would remain access-controlled; only lawfully releasable, redacted summaries would be public. Nonclassified does not mean public.
+        </p>
+      </div>
+
+      <div class="simulator reveal">
+        <div class="simulator__sidebar">
+          <button class="simulator__option simulator__option--active" data-decision="agriculture">
+            <span class="simulator__deputy">AI Agriculture Deputy</span>
+            <span class="simulator__option-title">Sustainable Grain Feed Subsidy</span>
+          </button>
+          <button class="simulator__option" data-decision="transportation">
+            <span class="simulator__deputy">AI Transportation Deputy</span>
+            <span class="simulator__option-title">Dynamic Rush-Hour Rail Scheduling</span>
+          </button>
+          <button class="simulator__option" data-decision="health">
+            <span class="simulator__deputy">AI Health Deputy</span>
+            <span class="simulator__option-title">Antiviral Strategic Stockpile Routing</span>
+          </button>
+          <button class="simulator__option" data-decision="education">
+            <span class="simulator__deputy">AI Education Deputy</span>
+            <span class="simulator__option-title">STEM Infrastructure Grant Award</span>
+          </button>
+        </div>
+
+        <div id="simulator-display" class="glass-card simulator__display">
+          <div class="simulator__header">
+            <div class="simulator__meta">
+              <span id="sim-deputy" class="simulator__deputy">AI Deputy of Agriculture</span>
+              <h3 id="sim-title" aria-live="polite" aria-atomic="true">Sustainable Grain Feed Subsidy Allocation</h3>
+            </div>
+            <span id="sim-status" aria-live="polite" aria-atomic="true" class="simulator__status simulator__status--success">Approved & Logged</span>
+          </div>
+
+          <div class="simulator__metrics">
+            <div class="simulator__metric">
+              <div id="sim-confidence" class="simulator__metric-value">98.4%</div>
+              <div class="simulator__metric-label">Fictional score (not calibrated)</div>
+              <div class="simulator__progress">
+                <div id="sim-confidence-bar" class="simulator__progress-bar simulator__progress-bar--agriculture"></div>
+              </div>
+            </div>
+            <div class="simulator__metric">
+              <div id="sim-funding" class="simulator__metric-value">$4,200,000</div>
+              <div class="simulator__metric-label">Funding Reallocated</div>
+            </div>
+          </div>
+
+          <div class="simulator__detail">
+            <span class="simulator__detail-label">Decisional Reasoning</span>
+            <div id="sim-reasoning" class="simulator__detail-content">
+              Relocating unused Q1/Q2 agricultural contingency funds directly into feed subsidies mitigates regional grain cost inflation. Computational analysis estimates a Q3 market stabilizer effect of -1.2% on consumer bread prices, protecting general market affordability.
+            </div>
+          </div>
+
+          <div class="simulator__detail">
+            <span class="simulator__detail-label">Underlying Evidence Base</span>
+            <div id="sim-evidence" class="simulator__detail-content">
+              Multi-spectral soil moisture satellite indexes (Q2), global shipping supply logs, grain pricing APIs, regional livestock grain supply deficit calculations.
+            </div>
+          </div>
+
+          <div class="simulator__detail">
+            <span class="simulator__detail-label">Invented rule reference (not real law)</span>
+            <div id="sim-law" class="simulator__detail-content">
+              Agricultural Resilience Act, Section 42-B (Automated Fund Matching)
+            </div>
+          </div>
+
+          <div class="simulator__footer">
+            <div>AI Model: <span id="sim-model" class="simulator__model">Aegis-Gov-v4.2-Pro</span></div>
+            <div id="sim-audit" class="simulator__audit">
+              Fictional reviewer: Elena Vance (illustrative sign-off)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="safeguards" class="safeguards-section">
+    <div class="layout__container">
+      <div class="layout__intro">
+        <div class="badge">Constitutional Defense</div>
+        <h2 class="layout__title">Oversight & Safeguards</h2>
+        <p>
+          Ensuring artificial intelligence remains a tool of the public, constrained by citizen rights and independent audit trails.
+        </p>
+      </div>
+
+      <div class="safeguards-split reveal">
+        <div class="safeguards-column safeguards-column--anti-corruption">
+          <h3>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+            </svg>
+            Anti-Corruption Framework
+          </h3>
+          <div class="safeguards-column__list">
+            <div class="safeguard-item">
+              <div class="safeguard-item__num">1</div>
+              <div class="safeguard-item__body">
+                <h4>No Financial Vulnerability</h4>
+                <p>AI has no personal financial interests, but its operators, vendors and training data can encode favoritism. Conflict disclosures and independent investigation remain necessary.</p>
+              </div>
+            </div>
+            <div class="safeguard-item">
+              <div class="safeguard-item__num">2</div>
+              <div class="safeguard-item__body">
+                <h4>Immutable Ledger Logs</h4>
+                <p>Every transaction, permit approval, and budget shift is recorded in tamper-evident audit trails, with privacy controls, retention rules and independent verification.</p>
+              </div>
+            </div>
+            <div class="safeguard-item">
+              <div class="safeguard-item__num">3</div>
+              <div class="safeguard-item__body">
+                <h4>Independent Multi-AI Auditing</h4>
+                <p>Separate specialized auditing, ethics, and cyber AI systems constantly cross-examine the primary executing AI.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="safeguards-column safeguards-column--rights">
+          <h3>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+            Proposed Citizen Safeguards
+          </h3>
+          <div class="safeguards-column__list">
+            <div class="safeguard-item">
+              <div class="safeguard-item__num">1</div>
+              <div class="safeguard-item__body">
+                <h4>Right to Explanation & Appeal</h4>
+                <p>This project proposes accessible reasons and timely human review for affected people. Existing legal rights, disclosure limits and remedies depend on the jurisdiction; contests go to the competent independent authority.</p>
+              </div>
+            </div>
+            <div class="safeguard-item">
+              <div class="safeguard-item__num">2</div>
+              <div class="safeguard-item__body">
+                <h4>Constitutional Blockades</h4>
+                <p>AI is strictly prohibited from enacting laws, modifying constitutional rights, conducting unauthorized surveillance, or overriding elections.</p>
+              </div>
+            </div>
+            <div class="safeguard-item">
+              <div class="safeguard-item__num">3</div>
+              <div class="safeguard-item__body">
+                <h4>Emergency Override Protocols</h4>
+                <p>Proposed controls requiring validation: named officials can suspend delegated execution through least-privilege, logged emergency procedures, with independent oversight and tested recovery. Suspension cannot override law or rights.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="implementation">
+    <div class="layout__container">
+      <div class="layout__intro">
+        <div class="badge">Implementation Roadmap</div>
+        <h2 class="layout__title">Gradual Phased Transition</h2>
+        <p>
+          Replacing administrative systems overnight is dangerous. We propose a controlled, phased evolution of digital public infrastructure.
+        </p>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline__line"></div>
+        <div class="timeline__progress"></div>
+
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass-card">
+            <h3><span>Phase I</span>AI Administrative Assistants</h3>
+            <p class="timeline__text">
+              AI models operate purely in advisory roles. They research legal precedents, organize municipal records, and draft summaries to expedite the work of human civil servants. No final decision power is delegated.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass-card">
+            <h3><span>Phase II</span>Supervised AI Deputies</h3>
+            <p class="timeline__text">
+              Routine executive processes (permit processing, logistics scheduling, standardized tax assessments) transition to automated AI Deputies. All actions require active human manager validation before completion.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card glass-card">
+            <h3><span>Phase III</span>Autonomous Administration</h3>
+            <p class="timeline__text">
+              Only after independent evaluation and lawful authorization could AI tools execute narrowly bounded, reversible administrative tasks. Elected human representatives step back from day-to-day office management and serve as high-level Constitutional Overseers, focusing on audits, ethics, and strategic objectives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reference-os"><div class="layout__container">
+    <div class="section-kicker">04 / REFERENCE OPERATING SYSTEM</div>
+    <h2>Read the rules behind the interface.</h2>
+    <p>A nonbinding research prototype—not a deployed government. The reference charter and deputy directives explore lawful mandates, human responsibility, rights, audit and appeal. Philippine-grounded research and a US federal comparison are design references, not legal authority or legal advice.</p>
+    <a href="https://github.com/2ndCommandAyala/Democracy-AI/blob/main/governance/CHARTER.md">Explore the draft charter ↗</a>
+    <a href="https://github.com/2ndCommandAyala/Democracy-AI/blob/main/governance/DEPUTY_DIRECTIVES.md">Read the deputy directives ↗</a>
+    <a href="https://github.com/2ndCommandAyala/Democracy-AI">View the research repository ↗</a>
+  </div></section>
+  <section class="cta-section">
+    <div class="layout__container cta-section__card reveal">
+      <div class="badge badge--amber cta-section__badge">Conclusion</div>
+      <h2>A Democracy Strengthened by AI</h2>
+      <p>
+        The long-term vision is not a government ruled by artificial intelligence, but a democracy strengthened by artificial intelligence—one where elected officials focus on representation and accountability while AI handles the complexity and scale of modern public administration.
+      </p>
+
+      <div class="glass-card feedback-poll">
+        <h4 class="feedback-poll__title">Local reflection exercise</h4>
+        <div class="feedback-poll__form" role="group" aria-labelledby="reflection-question">
+          <div>
+            <p id="reflection-question" class="feedback-poll__label">Would you support a Phase I trial in your municipal district?</p>
+            <div class="feedback-poll__options">
+              <label class="feedback-poll__option">
+                <input type="radio" name="support" value="yes" class="feedback-poll__radio"> Yes, fully support
+              </label>
+              <label class="feedback-poll__option">
+                <input type="radio" name="support" value="no" class="feedback-poll__radio"> No, require more safeguards
+              </label>
+            </div>
+          </div>
+          <button type="button" class="btn btn--primary feedback-poll__submit" disabled>
+            Reflect locally (not submitted)
+          </button>
+          <p id="reflection-result" role="status" class="feedback-poll__label">This exercise stays on this page. Nothing is submitted or saved.</p>
+          <noscript><p>The choices remain available for reflection; confirmation requires JavaScript. Nothing is sent.</p></noscript>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="layout__container site-footer__content">
+      <a href="#" class="site-footer__logo">
+        Democracy<span class="site-footer__logo-accent">.AI</span>
+      </a>
+      <ul class="site-footer__links">
+        <li><a href="#about">Proposal</a></li>
+        <li><a href="#structure">Structure</a></li>
+        <li><a href="#powers">Checks & Balances</a></li>
+        <li><a href="#deputies">Specializations</a></li>
+        <li><a href="#transparency">Simulate</a></li>
+        <li><a href="#safeguards">Oversight</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__bottom">
+      <p class="site-footer__copyright">
+        Democracy.AI · Independent exploratory proposal · No government affiliation or endorsement.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.min.js?v=20261202" defer></script>
+  <script src="lab.min.js?v=20261202" defer></script>
+</body>
+</html>
