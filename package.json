@@ -1,11 +1,12 @@
 {
   "name": "democracy-ai-reference",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Interactive democratic governance proposal and nonbinding AI deputy contracts",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node tests/browser.cjs"
+    "test": "node tests/ledger.cjs && node tests/browser.cjs && node tests/city-browser.cjs",
+    "icons": "node scripts/build-icons.mjs"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

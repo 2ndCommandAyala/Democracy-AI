@@ -6,6 +6,8 @@
 
 Help people understand policy options, inspect evidence and trade-offs, participate, and hold accountable human institutions to account. Optimizing service delivery is subordinate to rights, lawful authority and democratic legitimacy. “AI deputy” is a functional software label only. An identifiable human institution must own each proposed workflow and its outcomes; responsibility cannot be shifted to a vendor or model.
 
+Begin with a city-first, one-office service-information proposal, developed collectively with public servants and residents; see [SMART_CITY_PILOT.md](SMART_CITY_PILOT.md). Smart-city work does not imply surveillance, citywide authority or a national rollout. The proposed later human-mediated pilot requires separate lawful approvals; the present prototype's public/synthetic-data limits remain unchanged.
+
 ## 2. Reserved human authority
 
 Elections, legislative decisions, lawful executive discretion, judicial adjudication, appointments and constitutional oversight remain with the people and legally authorized human institutions. The prototype cannot enact rules, cast votes, issue judgments/warrants, determine legal status, punish, select elected officials, replace constitutional offices, or dismiss public servants. Human approval alone does not legalize an otherwise unlawful delegation. Civil-service merit, tenure, qualifications and due-process protections remain applicable.

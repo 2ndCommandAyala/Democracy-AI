@@ -2,6 +2,8 @@
 
 **Status: research-grounded, nonbinding prototype design.** This is not a constitution, legal opinion, government program, compliance certification, or authorization to exercise public power. “Deputy” means a software assistant, not a public office. Read [CHARTER.md](CHARTER.md), [DEPUTY_DIRECTIVES.md](DEPUTY_DIRECTIVES.md), and [GOVERNANCE_TESTS.md](GOVERNANCE_TESTS.md) together.
 
+**City-first implementation direction:** [SMART_CITY_PILOT.md](SMART_CITY_PILOT.md) proposes one willing Philippine city, one existing office and one Citizen's Charter information workflow, beginning with public/synthetic evidence and shadow evaluation. Any later staff-mediated live pilot needs separate lawful approval. No city partnership, live operation or national transition is assumed.
+
 ## Sources actually retrieved
 
 Public pages were fetched and relevant provisions inspected on **2026-12-02 UTC**. The dates below record retrieval, not enactment or a certification that all later law has been checked. LawPhil republishes primary legal texts; it is not the government publisher.
@@ -11,6 +13,8 @@ Public pages were fetched and relevant provisions inspected on **2026-12-02 UTC*
 3. **US Constitution** — [National Archives transcript](https://www.archives.gov/founding-docs/constitution-transcript), retrieved successfully. Article I §§1, 8, 9; Article II §1; Article III §1; Articles V–VI establish the relevant allocation of powers, appropriation constraint, amendment process, and supremacy framework. Read with amendments, not as an unchanged 1787 rulebook.
 4. **US Bill of Rights** — [National Archives transcript](https://www.archives.gov/founding-docs/bill-of-rights-transcript), retrieved successfully. Amendments I, IV, V and X supply expression, search, due-process and reserved-powers reference points.
 5. **US Amendments 11–27** — [National Archives transcript](https://www.archives.gov/founding-docs/amendments-11-27), retrieved successfully. Amendment XIV §1 addresses state action, due process and equal protection. This comparison does not transplant US doctrine into Philippine law.
+6. **Republic Act No. 7160 (Local Government Code of 1991)** — [LawPhil full text](https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html), retrieved successfully on 2026-12-02 UTC. §§17, 455 and 458 ground service selection and the distinct city mayor/council roles; §§305, 318–320 and 344 address local appropriation, budget and disbursement controls. Later amendments, implementing rules, local ordinances and current devolution arrangements require partner-specific legal review.
+7. **Republic Act No. 11032** — [LawPhil full text](https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html), retrieved successfully on 2026-12-02 UTC. §6 amends RA 9485's Citizen's Charter provision; §§8–9 address office-head accountability and accessing government services through amended/renumbered provisions. Use the selected city's current Charter and qualified review of applicable service standards, rather than inventing requirements, fees or universal processing deadlines. Current implementing rules and ARTA issuances were not reviewed in this research.
 
 ## Philippine grounding, with a distinct US comparison
 

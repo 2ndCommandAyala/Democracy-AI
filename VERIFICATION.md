@@ -1,5 +1,7 @@
 # Prototype verification
 
+## Initial 0.1 release (historical)
+
 Release verification: 2026-12-02.
 
 - 121 browser assertions pass against both the local preview and the served website.
