@@ -48,19 +48,19 @@ const check = (name, condition) => { assert(condition, name); results.push({ nam
    await page.locator('[data-tab="legislative"]').click();await page.keyboard.press('ArrowRight');check(`${viewport.width} branch keyboard tabs`,await page.locator('[data-tab="executive"]').getAttribute('aria-selected')==='true');
    await page.locator('[data-decision="health"]').click();await page.waitForFunction(()=>/Health/.test(document.querySelector('#sim-deputy').textContent));check(`${viewport.width} legacy ledger`,/Health/.test(await page.locator('#sim-deputy').textContent()));
    if(viewport.width<900){await page.locator('#menu-toggle').click();check(`${viewport.width} mobile menu open`,await page.locator('#menu-toggle').getAttribute('aria-expanded')==='true');await page.locator('#main-nav a').first().click();check(`${viewport.width} mobile menu closes`,await page.locator('#menu-toggle').getAttribute('aria-expanded')==='false');}
-   await page.evaluate(()=>{document.activeElement.blur();scrollTo(0,0);});await page.screenshot({path:path.join(output,`${viewport.width}-hero.png`)});
+   await page.evaluate(()=>{document.activeElement.blur();scrollTo(0,0);});await page.waitForFunction(()=>document.querySelector('#main-nav a[href="#about"]').classList.contains('site-nav__link--active'));await page.screenshot({path:path.join(output,`${viewport.width}-hero.png`)});
    await page.locator('#process').screenshot({path:path.join(output,`${viewport.width}-process.png`)});
    await page.locator('#lab').screenshot({path:path.join(output,`${viewport.width}-lab.png`)});
    await page.locator('#theme-toggle').click();check(`${viewport.width} light theme`,await page.locator('html').getAttribute('data-theme')==='light');
-   await page.evaluate(()=>{document.activeElement.blur();scrollTo(0,0);});await page.screenshot({path:path.join(output,`${viewport.width}-light.png`)});
+   await page.evaluate(()=>{document.activeElement.blur();scrollTo(0,0);});await page.waitForFunction(()=>document.querySelector('#main-nav a[href="#about"]').classList.contains('site-nav__link--active'));await page.screenshot({path:path.join(output,`${viewport.width}-light.png`)});
    check(`${viewport.width} no JS errors`,errors.length===0);check(`${viewport.width} no data writes`,writes.length===0);
    await context.close();
   }
-  const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const page=await context.newPage();await page.goto(base);
+  const context=await browser.newContext({javaScriptEnabled:false,reducedMotion:'reduce',viewport:{width:390,height:844}});const page=await context.newPage();await page.goto(base);
   check('no JS proposal readable',await page.locator('#structure').isVisible());check('no JS six process stages',await page.locator('[data-step]').count()===6);check('no JS limitations visible',await page.locator('#lab noscript').isVisible());
   check('no JS reflection cannot submit',await page.locator('form').count()===0 && await page.locator('.feedback-poll__submit').isDisabled());
   check('no JS overflow',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
-  await page.screenshot({path:path.join(output,'no-js.png')});await context.close();
+  check('no JS reduced-motion heading visible',await page.locator('h1').evaluate(e=>Number(getComputedStyle(e).opacity)===1));await page.screenshot({path:path.join(output,'no-js.png')});await context.close();
  } finally {await browser.close();fs.writeFileSync(path.join(output,'results.json'),JSON.stringify({base,checks:results.length,results},null,2));}
  console.log(JSON.stringify({checks:results.length,passed:true}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
